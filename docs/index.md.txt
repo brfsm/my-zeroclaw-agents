@@ -1,0 +1,18 @@
+# Welcome to My Digital Lab
+
+Built on the ZeroClaw framework.
+
+## Why I built this
+In the AI era, I want to own assets, not just use tools.
+This lab documents my agent architecture, 
+methodology, and everything that broke along the way.
+
+## Current lead agent: Nova
+Nova is my Content Intelligence Officer.
+- Monitors YouTube business intelligence 24/7
+- Converts transcripts into decision briefs
+- Filters low-ROI content before it reaches me
+
+## Navigation
+- [View SOUL.md] (02-Agents/NOVA/SOUL.md)
+- [Troubleshooting journal] (03-Journal/fixing-errors.md)
